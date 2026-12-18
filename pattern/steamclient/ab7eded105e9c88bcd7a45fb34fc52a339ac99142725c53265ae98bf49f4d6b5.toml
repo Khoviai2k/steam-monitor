@@ -1,0 +1,6 @@
+[monitor]
+schema = 1
+component = "steamclient"
+dll_sha256 = "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5"
+source = "appmanifest_acf"
+pattern = "appmanifest_<appid>.acf"
