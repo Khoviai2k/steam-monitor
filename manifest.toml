@@ -1,5 +1,5 @@
 schema_version = 1
-revision = 4
+revision = 5
 min_dll_schema = 1
 
 [[artifacts]]
@@ -10,6 +10,11 @@ size_bytes = 1131
 [[artifacts]]
 path = "ipc/steamclient/669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b.toml"
 sha256 = "8fc47306eff6fcd8b040cefd430ad78a74d9e5573598275c2928aa0d95a92d18"
+size_bytes = 1131
+
+[[artifacts]]
+path = "ipc/steamclient/ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5.toml"
+sha256 = "745fc671de457c1a5c9879cd832a4cc8b6f95b8c736f032b90466f46c3a2a63f"
 size_bytes = 1131
 
 [[artifacts]]
@@ -29,8 +34,8 @@ size_bytes = 3907
 
 [[artifacts]]
 path = "pattern/steamclient/ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5.toml"
-sha256 = "8c6d95837c91cc0c7c0e8d42a7a31329078a824509f020e52355a8bd89466b1f"
-size_bytes = 190
+sha256 = "e5952b56f0e3a2b95cbd2f4dbacc9e4bb0229a4458ca339321a9c610020c2d0e"
+size_bytes = 3986
 
 [[artifacts]]
 path = "pattern/steamclient/ebf46f84606e4dc49ebd551f6621f7ca5c19927d572a49f0aa4925ce9414096c.toml"
@@ -49,8 +54,8 @@ size_bytes = 1580
 
 [[artifacts]]
 path = "pattern/steamui/b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21.toml"
-sha256 = "f80c03430f6f01ffcd281cf6347a2cc8e8b966d48e7657259ea2bc0e99f668e7"
-size_bytes = 186
+sha256 = "f5cb2b0fb39c76dba703e51ed9539c94525e274c3389d8b55308c7875ffb7a8e"
+size_bytes = 1628
 
 [[artifacts]]
 path = "pattern/steamui/cd9226db4e6c28942df70c22c0475d91fdd62cba5f100baae2d65af57cabb610.toml"
